@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./logo.png" alt="MORO Tools Logo" width="130" />
+  <img src="./more-logo.png" alt="MORO Tools Logo" width="130" />
   <h1>MORO Tools</h1>
 
   <p>
